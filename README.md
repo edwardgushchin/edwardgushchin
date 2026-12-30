@@ -16,4 +16,3 @@ You can reach me on [Telegram](https://t.me/eduardgushchin) or by [email](mailto
 🌸 Developer tools
 
 - [AI Taskboard](https://github.com/edwardgushchin/AI-Taskboard) — An agent-native Kanban task board for software projects.
-- [Codex Worklog](https://github.com/edwardgushchin/codex-worklog) — A local Codex plugin that automatically records what changed, when, and why in an append-only Markdown worklog.
